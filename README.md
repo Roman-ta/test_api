@@ -2,9 +2,13 @@
 API Endpoints
 
 GET     /api/tasks       Get all tasks
+
 GET     /api/tasks{id}   Get single task
+
 POST    /api/tasks       Get all tasks
+
 PUT     /api/tasks       Update task
+
 DELETE  /api/tasks       Delete task
 
 
